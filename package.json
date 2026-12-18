@@ -2,7 +2,7 @@
   "name": "devsynx-workspace",
   "private": true,
   "scripts": {
-    "start": "node init && node backend/server.js",
+    "start": "node backend/server.js",
     "backend": "node backend/server.js",
     "vercel-build": "node scripts/vercel-build.mjs"
   }
